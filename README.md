@@ -20,6 +20,8 @@ The tab-switch counter is the first shipped signal. The camera check is an exper
 3. Click **Load unpacked** and select this folder.
 4. Pin **Certification Anticheat** and click its toolbar icon.
 
+If the extension does not notice the quiz on its own (it only auto-detects on the supported training hosts listed below), open the quiz page, click the toolbar icon, and press **Start monitoring** in the popup. That works on any `http(s)` page.
+
 ## How it works
 
 ### Tab / app switch counter

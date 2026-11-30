@@ -1,3 +1,7 @@
 ._*
 .agents/
 skills-lock.json
+
+#docs
+docs/manual/img
+docs/manual/manual.html
